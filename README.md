@@ -4,6 +4,18 @@ A mod of the Spectrum game Green Beret, by Imagine from the Konami arcade game, 
 
 It keeps the rules, the stages, the texts and the sounds of the original. The program has none of them in it. It reads them from the tape file at the start, and puts new colours over the pictures.
 
+<img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen in new colours"> <img src="docs/screenshots/trucks.png" width="256" height="192" alt="A flamethrower against a soldier at the missile trucks"> <img src="docs/screenshots/bridge.png" width="256" height="192" alt="Three autogyros at the bridge">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Green Beret Enhancer](https://spun.nextbestnetwork.com/catalogue/f4hek8). On a Next with SPUN:
+
+```
+.spun get f4hek8
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/f4hek8/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/green_beret](https://www.stalepixels.com/dev/spooge/green_beret/).
+
 ## What you need
 
 - A ZX Spectrum Next with 1 MB of RAM or more.
